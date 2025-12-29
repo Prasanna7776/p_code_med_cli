@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-12-28T21:01:10Z",
+  "bundle": {
+    "path": "C:\\Users\\DEEPAK CHOWDARY\\OneDrive\\Desktop\\Prasanna code\\dist\\bundle.tar.gz",
+    "sha256": "sha256:f19ee3151e8fbd86c21170ad6c4eb9a91592ede7db3cf5fb047dd9d8a5c471d3",
+    "bytes": 216
+  },
+  "signing": {
+    "signature_path": "C:\\Users\\DEEPAK CHOWDARY\\OneDrive\\Desktop\\Prasanna code\\dist\\bundle.tar.gz.sig",
+    "public_key_path": "C:\\Users\\DEEPAK CHOWDARY\\OneDrive\\Desktop\\Prasanna code\\keys\\cosign.pub",
+    "private_key_path": "C:\\Users\\DEEPAK CHOWDARY\\OneDrive\\Desktop\\Prasanna code\\keys\\cosign.key"
+  },
+  "verification": {
+    "status": "ok",
+    "command": "cosign verify-blob ..."
+  },
+  "opa_eval": {
+    "query": "data.med.allow",
+    "inputs": {
+      "allow_input": "examples/input_allow.json",
+      "deny_input": "examples/input_deny.json"
+    },
+    "results": {
+      "allow": "true",
+      "deny": "false"
+    }
+  }
+}

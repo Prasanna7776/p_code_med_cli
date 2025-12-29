@@ -1,0 +1,11 @@
+{
+  "1765791165": [
+    "Missing tamper-lab cases (no tamper evidence)",
+    "Hygiene: evidence includes private_key_path (avoid logging this in final pipeline)"
+  ],
+  "1765791169": [
+    "Missing verify result in evidence",
+    "Missing signature_path",
+    "Hygiene: evidence includes private_key_path (avoid logging this in final pipeline)"
+  ]
+}

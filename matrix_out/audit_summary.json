@@ -1,0 +1,21 @@
+{
+  "runs_total": 2,
+  "status_counts": {
+    "WARN": 1,
+    "FAIL": 1
+  },
+  "pass_rate": 0.0,
+  "warn_rate": 0.5,
+  "fail_rate": 0.5,
+  "unique_bundle_digests": 1,
+  "bundle_digest_counts": {
+    "sha256:19109b7d0176f95356981dcff685a3f98d7acdc9bea16108ad408e9e03e62eb6": 2
+  },
+  "avg_evidence_completeness": 0.7857142857142857,
+  "tamper_expected_rate": 1.0,
+  "opa_sanity_pass_rate": 1.0,
+  "verify_ok_rate": 1.0,
+  "private_key_path_logged_rate": 1.0,
+  "bundle_file_digest_match_rate": 1.0,
+  "signature_file_exists_rate": 1.0
+}

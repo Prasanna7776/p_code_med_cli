@@ -1,0 +1,4 @@
+cosign version
+opa version
+
+

@@ -1,0 +1,3 @@
+run,status,evidence_completeness_score,has_timestamp,has_bundle_digest,has_signature_path,has_public_key_path,has_verify_result,verify_ok,has_tamper_lab,tamper_expected,has_opa_results,opa_sanity_pass,logs_private_key_path,bundle_file_exists,bundle_file_digest_matches,signature_file_exists
+1765791165,WARN,0.8571428571428571,True,True,True,True,True,True,False,,True,True,True,True,True,True
+1765791169,FAIL,0.7142857142857143,True,True,False,True,False,,True,True,True,True,True,True,True,
